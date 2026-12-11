@@ -19,26 +19,26 @@ imlevel_1D4FF4D1_083B_DCAF_41A1_0D4815453534.url = media/panorama_08B5401A_06FE_
 imlevel_1D4B9426_083B_D3F5_4197_3552A1618C28.url = media/panorama_08B5401A_06FE_89CE_418C_5C4740BDFCC2_HS_wn2i7a4u_en.webp
 
 ### Title
-panorama_0A44C97F_06FE_BA46_4175_1BFEB80708DD.label = Boundary Point 1
-panorama_0A44DAD1_06FE_9E5A_4184_CECF73FCC4E1.label = Boundary Point 2
-panorama_0A449C12_06FE_79DE_4175_F1E10DAA3ED9.label = Boundary Point 3
-panorama_0A479479_06FD_8A4A_418E_AFFFAC3E868E.label = Boundary Point 4
-panorama_0A47A5BF_06FD_8AC6_4197_5B83C4E73BBF.label = Boundary Point 5
-panorama_0A479E40_06FD_B9BB_4171_E8B1F3EA52C8.label = Boundary Point 6
-panorama_0A443868_06FE_9A4A_4185_3F2F27BEED19.label = Center View
-panorama_0A44122F_06FE_89C5_4194_0FB2D6908A7D.label = Corner 1
-panorama_0A446371_06FE_8E5A_4170_3A3D05163E70.label = Corner 2
-panorama_0A478D38_06FD_9BCB_4193_EBC677E9DCDA.label = Corner 3 ( Triangle )
-panorama_0A478695_06FD_96DA_4181_DBD10A5DFC6D.label = Corner 4
-panorama_0A39F0B6_06FE_8AC6_4191_4E4676C359BC.label = Entry gate
-panorama_08B5401A_06FE_89CE_418C_5C4740BDFCC2.label = Highest Pano
-panorama_0A9F5D00_06FE_7BBB_4198_E259650C7B68.label = M4E Rectangle Adivasi Area
-panorama_0BD65C1B_0705_B9CE_4192_C0AD5B742703.label = M5 R
-panorama_0BD62437_0705_89C6_4191_F29104B86E42.label = M5 R
+panorama_0A44C97F_06FE_BA46_4175_1BFEB80708DD.label = North Side 50 m
+panorama_0A44DAD1_06FE_9E5A_4184_CECF73FCC4E1.label = East Side 50 m
+panorama_0A449C12_06FE_79DE_4175_F1E10DAA3ED9.label = South East Side 51 m
+panorama_0A479479_06FD_8A4A_418E_AFFFAC3E868E.label = South Side 50 m
+panorama_0A47A5BF_06FD_8AC6_4197_5B83C4E73BBF.label = West Side South 50 m
+panorama_0A479E40_06FD_B9BB_4171_E8B1F3EA52C8.label = West Side 50 m
+panorama_0A443868_06FE_9A4A_4185_3F2F27BEED19.label = Aerial View 100 m
+panorama_0A44122F_06FE_89C5_4194_0FB2D6908A7D.label = North East Corner 49 m
+panorama_0A446371_06FE_8E5A_4170_3A3D05163E70.label = South East Corner 50 m
+panorama_0A478D38_06FD_9BCB_4193_EBC677E9DCDA.label = South West Side 49 m
+panorama_0A478695_06FD_96DA_4181_DBD10A5DFC6D.label = North West Corner 50 m
+panorama_0A39F0B6_06FE_8AC6_4191_4E4676C359BC.label = Entry Gate
+panorama_08B5401A_06FE_89CE_418C_5C4740BDFCC2.label = Aerial View 285 m
+panorama_0A9F5D00_06FE_7BBB_4198_E259650C7B68.label = 99 Year Lease Land 37 m
+panorama_0BD65C1B_0705_B9CE_4192_C0AD5B742703.label = Gat 110 North 51 m
+panorama_0BD62437_0705_89C6_4191_F29104B86E42.label = Gat 110 South 56 m
 
 ## Tour
 
 ### Description
 
 ### Title
-tour.name = Joaquim&Seema Farm House 
+tour.name = Joaquim & Seema Farm House – 360 Tour
