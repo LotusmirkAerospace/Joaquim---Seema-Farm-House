@@ -1,0 +1,53 @@
+/* Lotusmirk left location menu - drop-in for any 3DVista web export of this tour.
+   Loaded by lm-left-menu.js. No other file needs editing. */
+#lm-menu, #lm-menu * { box-sizing: border-box; }
+#lm-menu {
+  position: fixed; left: 10px; top: 96px; z-index: 50;
+  width: 240px; max-height: calc(100vh - 118px);
+  display: flex; flex-direction: column;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #fff; user-select: none; -webkit-user-select: none;
+  background: rgba(14, 22, 30, .58);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,.22); border-radius: 8px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.35);
+  transition: transform .25s ease, opacity .25s ease;
+}
+#lm-menu .lm-head {
+  padding: 9px 12px 7px; font-size: 12px; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.85);
+  border-bottom: 1px solid rgba(255,255,255,.18);
+  display: flex; align-items: center; justify-content: space-between;
+}
+#lm-menu .lm-close { display: none; background: none; border: 0; color: #fff; font-size: 22px; line-height: 1; cursor: pointer; padding: 0 2px; }
+#lm-menu .lm-list { list-style: none; margin: 0; padding: 6px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+#lm-menu .lm-list::-webkit-scrollbar { width: 6px; }
+#lm-menu .lm-list::-webkit-scrollbar-thumb { background: rgba(255,255,255,.3); border-radius: 3px; }
+#lm-menu .lm-item {
+  display: flex; align-items: center; gap: 8px; width: 100%;
+  margin: 0 0 4px; padding: 8px 10px; text-align: left;
+  font: inherit; font-size: 14px; font-weight: 600; color: #fff; cursor: pointer;
+  background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.16); border-radius: 6px;
+  transition: background .15s ease, transform .15s ease, border-color .15s ease;
+}
+#lm-menu .lm-item:last-child { margin-bottom: 0; }
+#lm-menu .lm-num { flex: 0 0 auto; min-width: 20px; height: 20px; line-height: 20px; text-align: center; font-size: 11px; font-weight: 700; border-radius: 10px; background: rgba(255,255,255,.2); }
+#lm-menu .lm-item:hover, #lm-menu .lm-item:focus-visible { background: rgba(255,255,255,.26); border-color: rgba(255,255,255,.5); transform: translateX(3px); outline: none; }
+#lm-menu .lm-item.lm-active { background: #f5a623; border-color: #ffd37a; color: #1a1205; }
+#lm-menu .lm-item.lm-active .lm-num { background: rgba(26,18,5,.18); }
+#lm-toggle {
+  display: none; position: fixed; left: 10px; top: 10px; z-index: 51;
+  padding: 9px 13px; font: 700 14px "Segoe UI", Roboto, Arial, sans-serif; color: #fff; cursor: pointer;
+  background: rgba(14,22,30,.72); border: 1px solid rgba(255,255,255,.35); border-radius: 22px;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+#lm-toggle .lm-burger { display: inline-block; margin-right: 7px; font-size: 16px; line-height: 1; vertical-align: -1px; }
+/* Small screens: collapsed drawer opened by the button */
+@media (max-width: 760px), (max-height: 500px) {
+  #lm-toggle { display: block; }
+  #lm-menu { top: 56px; left: 10px; width: min(78vw, 280px); max-height: calc(100vh - 70px); max-height: calc(100dvh - 70px);
+             transform: translateX(-120%); opacity: 0; pointer-events: none; }
+  #lm-menu.lm-open { transform: none; opacity: 1; pointer-events: auto; }
+  #lm-menu .lm-close { display: block; }
+  #lm-menu .lm-item { font-size: 15px; padding: 10px 10px; }
+}
